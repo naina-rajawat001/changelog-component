@@ -1,0 +1,43 @@
+body {
+  padding: 10%;
+  margin: 0 auto;
+  font-family: Nunito;
+  font-size: 20px;
+}
+main {
+  border: 2px solid rgb(83, 83, 83);
+  border-radius: 7%;
+}
+
+
+header {
+  text-align: center;
+}
+
+header h1 {
+  font-size: 3rem;
+
+}
+
+
+
+table {
+  height: 500px;
+  margin: 10% auto;
+  border-collapse: collapse;
+}
+
+tbody{
+  width: 100%;
+}
+
+tbody tr td {
+  border-left: 2px solid rgb(17, 17, 17);
+
+}
+
+tbody tr td .changes {
+  border-left: 2px solid red ;
+  padding-left: 10%;
+}
+
